@@ -1,5 +1,5 @@
 {
-  "last_no": 6,
+  "last_no": 7,
   "episodes": [
     {
       "no": 1,
@@ -108,6 +108,23 @@
       "video_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_006_kariyer_basamaklari_maas_farki/gy_006_kariyer_basamaklari_maas_farki.mp4",
       "caption_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_006_kariyer_basamaklari_maas_farki/caption.txt",
       "created_at": "2026-11-28"
+    },
+    {
+      "no": 7,
+      "id": "gy_007",
+      "title": "Tek Hekim Raporunda 40 Gün Sınırı Aşılırsa Ne Olur? (Hastalık Raporları Yönetmeliği m. 6)",
+      "laws": [
+        "Devlet Memurlarına Verilecek Hastalık Raporları ile Hastalık ve Refakat İznine İlişkin Usul ve Esaslar Hakkında Yönetmelik m. 6 & m. 7 (10+10 Gün, Yıllık 40 Gün Tavanı & Resmî Sağlık Kurulu Onayı)",
+        "657 sayılı DMK m. 105, m. 125 & m. 94 (Hastalık İzni, Özürsüz Devamsızlık Disiplin Cezaları & Müstafi Sayılma)"
+      ],
+      "duration_sec": 66.58,
+      "scenes": 9,
+      "beats": 27,
+      "voice": "gemini:gemini-2.5-flash-preview-tts:Charon",
+      "voice_locked": true,
+      "video_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_007_tek_hekim_rapor_40_gun/gy_007_tek_hekim_rapor_40_gun.mp4",
+      "caption_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_007_tek_hekim_rapor_40_gun/caption.txt",
+      "created_at": "2026-11-29"
     }
   ]
 }

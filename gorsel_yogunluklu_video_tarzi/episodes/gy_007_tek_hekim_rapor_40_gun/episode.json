@@ -1,0 +1,124 @@
+{
+  "id": "gy_007",
+  "title": "Tek Hekim Raporunda 40 Gün Sınırı Aşılırsa Ne Olur? (Hastalık Raporları Yönetmeliği m. 6)",
+  "handle": "@gyskamu",
+  "scenes": [
+    {
+      "id": "s01_kanca",
+      "art": "S01Kanca",
+      "kicker": "SAĞLIK RAPORU · KRİTİK SINIR",
+      "headline": ["41. günün raporu", "*neden geçersiz?*"],
+      "footer": "HASTALIK RAPORLARI YÖNETMELİĞİ m.6",
+      "dark": false,
+      "beats": [
+        { "say": "Dur! Yıl içinde parça parça aldığın raporlar", "pill": "*Dur!* Yıl içinde parça parça aldığın raporlar", "sfx": ["stamp", ["riser", 0.10]] },
+        { "say": "kırk bir güne ulaştıysa büyük tehlike var!", "pill": "*41 güne* ulaştıysa büyük tehlike var!", "sfx": ["thud"] },
+        { "say": "Kırk birinci günün raporu neden geçersiz sayılır?", "pill": "*41. günün raporu* neden geçersiz sayılır?", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s02_on_gun",
+      "art": "S02OnGun",
+      "kicker": "YÖNETMELİK m.6/1 · TEMEL KURAL",
+      "headline": ["Tek hekimde", "*10+10* kuralı"],
+      "footer": "TEK SEFERDE EN FAZLA 10 + 10 GÜN",
+      "dark": false,
+      "beats": [
+        { "say": "Önce temel kuralı bil:", "pill": "Önce *temel kuralı* bil:", "sfx": ["flip"] },
+        { "say": "Tek hekim bir defada en fazla on gün,", "pill": "Tek hekim bir defada en fazla *10 gün*,", "sfx": ["pop"] },
+        { "say": "kontrolle en fazla on gün daha rapor verebilir.", "pill": "kontrolle en fazla *10 gün daha* rapor verebilir.", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s03_kirk_gun",
+      "art": "S03KirkGun",
+      "kicker": "YÖNETMELİK m.6/6 · YILLIK TAVAN",
+      "headline": ["Bir takvim yılında", "*40 gün* sınırı!"],
+      "footer": "OCAK–ARALIK · AİLE HEKİMİ DAHİL",
+      "dark": false,
+      "beats": [
+        { "say": "Ama asıl kritik sınır şimdi geliyor!", "pill": "Ama *asıl kritik sınır* şimdi geliyor!", "sfx": ["riser"] },
+        { "say": "Bir takvim yılında tek hekim raporlarının toplamı", "pill": "Bir takvim yılında *tek hekim* raporlarının toplamı", "sfx": ["tick"] },
+        { "say": "kırk günü kesinlikle geçemez!", "pill": "*40 günü* kesinlikle geçemez!", "sfx": ["lock", ["stamp", 0.14]] }
+      ]
+    },
+    {
+      "id": "s04_heyet_onayi",
+      "art": "S04HeyetOnayi",
+      "kicker": "41. GÜN KURALI · SAĞLIK KURULU",
+      "headline": ["41. günde", "*heyet onayı* şart!"],
+      "footer": "RESMÎ SAĞLIK KURULU ONAYI ZORUNLU",
+      "dark": false,
+      "beats": [
+        { "say": "Kırk günü aştığın an, kırk birinci günkü", "pill": "*40 günü* aştığın an, 41. günkü", "sfx": ["slash"] },
+        { "say": "tek hekim raporu kendiliğinden geçersizdir!", "pill": "tek hekim raporu *kendiliğinden geçersizdir!*", "sfx": ["thud"] },
+        { "say": "Mutlaka resmî sağlık kurulu onayı şarttır!", "pill": "Mutlaka *resmî sağlık kurulu* onayı şarttır!", "sfx": ["stamp"] }
+      ]
+    },
+    {
+      "id": "s05_devamsizlik",
+      "art": "S05Devamsizlik",
+      "kicker": "YÖNETMELİK m.7 · BÜYÜK TUZAK",
+      "headline": ["Onaylatmazsan", "*ne olur?*"],
+      "footer": "HASTALIK İZNİNE ÇEVRİLMEZ · GÖREVE DAVET",
+      "dark": false,
+      "beats": [
+        { "say": "Peki raporu heyete onaylatmazsan ne olur?", "pill": "Raporu heyete *onaylatmazsan* ne olur?", "sfx": ["bell"] },
+        { "say": "Raporun hastalık iznine çevrilmez, okula çağrılırsın.", "pill": "Raporun *izne çevrilmez*, okula çağrılırsın.", "sfx": ["pop"] },
+        { "say": "Gitmezsen özürsüz devamsızlık sayılır!", "pill": "Gitmezsen *özürsüz devamsızlık* sayılır!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s06_cezalar",
+      "art": "S06Cezalar",
+      "kicker": "657 SAYILI DMK · m.125 & m.94",
+      "headline": ["Disiplin ve", "*müstafi* riski!"],
+      "footer": "ÖZÜRSÜZ DEVAMSIZLIK SONUÇLARI",
+      "dark": false,
+      "beats": [
+        { "say": "İşin ucu çok ağır:", "pill": "İşin ucu *çok ağır*:", "sfx": ["riser"] },
+        { "say": "Bir iki gün aylıktan kesme, üç dokuz gün kademe durdurma...", "pill": "*1–2 gün* aylıktan kesme, *3–9 gün* kademe durdurma...", "sfx": ["tick", ["tick", 0.24]] },
+        { "say": "Kesintisiz on günse memuriyetten çekilmiş sayılma!", "pill": "Kesintisiz *10 gün*: memuriyetten *çekilmiş sayılma!*", "sfx": ["thud", ["stamp", 0.14]] }
+      ]
+    },
+    {
+      "id": "s07_ekys_ipucu",
+      "art": "S07EkysIpucu",
+      "kicker": "EKYS ALTIN İPUCU · İSTİSNA",
+      "headline": ["Heyet raporu 40 güne", "*dahil mi?*"],
+      "footer": "SAĞLIK KURULU RAPORLARI LİMİT DIŞIDIR",
+      "dark": false,
+      "beats": [
+        { "say": "İşte EKYS’de çok sorulan altın detay:", "pill": "*EKYS’de* çok sorulan altın detay:", "sfx": ["ding"] },
+        { "say": "Kırk gün sınırı sadece tek hekim içindir.", "pill": "40 gün sınırı *sadece tek hekim* içindir.", "sfx": ["pop"] },
+        { "say": "Doğrudan sağlık kurulu raporları bu limite girmez!", "pill": "*Sağlık kurulu raporları* bu limite girmez!", "sfx": ["powerup"] }
+      ]
+    },
+    {
+      "id": "s08_bilanco",
+      "art": "S08Bilanco",
+      "kicker": "RAPOR SINIRI BİLANÇOSU",
+      "headline": ["Rakamlar", "*çok net!*"],
+      "footer": "HASTALIK RAPORLARI YÖNETMELİĞİ m.6",
+      "dark": false,
+      "beats": [
+        { "say": "Özetle, rakamlar çok net:", "pill": "Özetle, *rakamlar* çok net:", "sfx": ["stamp"] },
+        { "say": "Yılda kırk gün tek hekim sınırı.", "pill": "Yılda *40 gün* tek hekim sınırı.", "sfx": ["pop"] },
+        { "say": "Kırk birinci günde mutlaka sağlık kurulu onayı!", "pill": "*41. günde* mutlaka *sağlık kurulu* onayı!", "sfx": ["lock"] }
+      ]
+    },
+    {
+      "id": "s09_kapanis",
+      "art": "S09Kapanis",
+      "kicker": "AÇIKLAMAYI MUTLAKA OKU · @gyskamu",
+      "headline": ["Haklarını bil,", "*mağdur* olma!"],
+      "footer": "TÜM YÖNETMELİK MADDELERİ AÇIKLAMADA 👇",
+      "dark": false,
+      "beats": [
+        { "say": "Haklarını ve sınırları bil, mağdur olma!", "pill": "*Haklarını* ve sınırları bil, mağdur olma!", "sfx": ["ding"] },
+        { "say": "Bilmen gereken tüm yönetmelik maddeleri açıklamada, mutlaka oku!", "pill": "Tüm yönetmelik maddeleri *açıklamada*, mutlaka oku!", "sfx": ["notif"] },
+        { "say": "Öğretmen arkadaşına gönder, bizi takip et!", "pill": "Öğretmen arkadaşına *gönder*, takip et!", "sfx": ["cash"] }
+      ]
+    }
+  ]
+}

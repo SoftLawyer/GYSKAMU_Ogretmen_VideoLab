@@ -1,0 +1,236 @@
+{
+ "fps": 30,
+ "total": 66.58,
+ "audio": "gv/gy_007/master.mp3",
+ "voice": {
+  "id": "gemini:gemini-2.5-flash-preview-tts:Charon",
+  "locked": true
+ },
+ "scenes": [
+  {
+   "id": "s01_kanca",
+   "start": 0.0,
+   "end": 8.56,
+   "beats": [
+    {
+     "start": 0.0,
+     "voiceStart": 0.55,
+     "voiceEnd": 3.54,
+     "end": 3.59
+    },
+    {
+     "start": 3.59,
+     "voiceStart": 3.64,
+     "voiceEnd": 6.03,
+     "end": 6.08
+    },
+    {
+     "start": 6.08,
+     "voiceStart": 6.13,
+     "voiceEnd": 8.52,
+     "end": 8.56
+    }
+   ]
+  },
+  {
+   "id": "s02_on_gun",
+   "start": 8.56,
+   "end": 15.08,
+   "beats": [
+    {
+     "start": 8.56,
+     "voiceStart": 8.84,
+     "voiceEnd": 10.06,
+     "end": 10.11
+    },
+    {
+     "start": 10.11,
+     "voiceStart": 10.16,
+     "voiceEnd": 12.35,
+     "end": 12.4
+    },
+    {
+     "start": 12.4,
+     "voiceStart": 12.45,
+     "voiceEnd": 15.04,
+     "end": 15.08
+    }
+   ]
+  },
+  {
+   "id": "s03_kirk_gun",
+   "start": 15.08,
+   "end": 21.62,
+   "beats": [
+    {
+     "start": 15.08,
+     "voiceStart": 15.36,
+     "voiceEnd": 17.25,
+     "end": 17.3
+    },
+    {
+     "start": 17.3,
+     "voiceStart": 17.35,
+     "voiceEnd": 19.8,
+     "end": 19.85
+    },
+    {
+     "start": 19.85,
+     "voiceStart": 19.9,
+     "voiceEnd": 21.58,
+     "end": 21.62
+    }
+   ]
+  },
+  {
+   "id": "s04_heyet_onayi",
+   "start": 21.62,
+   "end": 28.72,
+   "beats": [
+    {
+     "start": 21.62,
+     "voiceStart": 21.9,
+     "voiceEnd": 23.3,
+     "end": 23.35
+    },
+    {
+     "start": 23.35,
+     "voiceStart": 23.4,
+     "voiceEnd": 26.26,
+     "end": 26.31
+    },
+    {
+     "start": 26.31,
+     "voiceStart": 26.36,
+     "voiceEnd": 28.68,
+     "end": 28.72
+    }
+   ]
+  },
+  {
+   "id": "s05_devamsizlik",
+   "start": 28.72,
+   "end": 36.33,
+   "beats": [
+    {
+     "start": 28.72,
+     "voiceStart": 29.0,
+     "voiceEnd": 31.14,
+     "end": 31.19
+    },
+    {
+     "start": 31.19,
+     "voiceStart": 31.24,
+     "voiceEnd": 34.16,
+     "end": 34.21
+    },
+    {
+     "start": 34.21,
+     "voiceStart": 34.26,
+     "voiceEnd": 36.29,
+     "end": 36.33
+    }
+   ]
+  },
+  {
+   "id": "s06_cezalar",
+   "start": 36.33,
+   "end": 43.87,
+   "beats": [
+    {
+     "start": 36.33,
+     "voiceStart": 36.61,
+     "voiceEnd": 37.69,
+     "end": 37.74
+    },
+    {
+     "start": 37.74,
+     "voiceStart": 37.79,
+     "voiceEnd": 40.94,
+     "end": 40.99
+    },
+    {
+     "start": 40.99,
+     "voiceStart": 41.04,
+     "voiceEnd": 43.83,
+     "end": 43.87
+    }
+   ]
+  },
+  {
+   "id": "s07_ekys_ipucu",
+   "start": 43.87,
+   "end": 51.55,
+   "beats": [
+    {
+     "start": 43.87,
+     "voiceStart": 44.15,
+     "voiceEnd": 46.69,
+     "end": 46.74
+    },
+    {
+     "start": 46.74,
+     "voiceStart": 46.79,
+     "voiceEnd": 48.88,
+     "end": 48.93
+    },
+    {
+     "start": 48.93,
+     "voiceStart": 48.98,
+     "voiceEnd": 51.51,
+     "end": 51.55
+    }
+   ]
+  },
+  {
+   "id": "s08_bilanco",
+   "start": 51.55,
+   "end": 57.38,
+   "beats": [
+    {
+     "start": 51.55,
+     "voiceStart": 51.83,
+     "voiceEnd": 53.21,
+     "end": 53.26
+    },
+    {
+     "start": 53.26,
+     "voiceStart": 53.31,
+     "voiceEnd": 54.94,
+     "end": 54.99
+    },
+    {
+     "start": 54.99,
+     "voiceStart": 55.04,
+     "voiceEnd": 57.34,
+     "end": 57.38
+    }
+   ]
+  },
+  {
+   "id": "s09_kapanis",
+   "start": 57.38,
+   "end": 66.58,
+   "beats": [
+    {
+     "start": 57.38,
+     "voiceStart": 57.66,
+     "voiceEnd": 59.69,
+     "end": 59.74
+    },
+    {
+     "start": 59.74,
+     "voiceStart": 59.79,
+     "voiceEnd": 63.21,
+     "end": 63.26
+    },
+    {
+     "start": 63.26,
+     "voiceStart": 63.31,
+     "voiceEnd": 65.58,
+     "end": 66.58
+    }
+   ]
+  }
+ ]
+}
