@@ -98,11 +98,11 @@ export const S02OnGun: React.FC = () => {
 
       {/* Alt Özet */}
       <g transform={`translate(486,620) scale(${p0})`}>
-        <rect x={-380} y={-58} width={760} height={116} rx={24} fill={C.paper} stroke={INK} strokeWidth={6} />
-        <text y={-6} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={22} letterSpacing={2.5} fill={C.muted}>
+        <rect x={-420} y={-58} width={840} height={116} rx={24} fill={C.paper} stroke={INK} strokeWidth={6} />
+        <text y={-8} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={22} letterSpacing={2.5} fill={C.muted}>
           TEK HEKİM TEK SEFERDE ÜST SINIR
         </text>
-        <text y={40} textAnchor="middle" fontFamily={D} fontSize={44} fill={C.espresso}>
+        <text y={38} textAnchor="middle" fontFamily={D} fontSize={36} fill={C.espresso}>
           10 Gün + Kontrol 10 Gün = En Fazla 20 Gün
         </text>
       </g>
@@ -232,11 +232,11 @@ export const S05Devamsizlik: React.FC = () => {
           {/* Üstte Göreve Çağrı Kartı */}
           {p1 > 0.05 && (
             <g transform={`translate(486,210) scale(${p1})`}>
-              <rect x={-320} y={-85} width={640} height={170} rx={24} fill={C.paper} stroke={INK} strokeWidth={6} />
+              <rect x={-390} y={-85} width={780} height={170} rx={24} fill={C.paper} stroke={INK} strokeWidth={6} />
               <text y={-18} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={23} letterSpacing={3} fill={C.rust}>
                 ONAYSIZ 41. GÜN RAPORU
               </text>
-              <text y={36} textAnchor="middle" fontFamily={D} fontSize={44} fill={C.espresso}>
+              <text y={36} textAnchor="middle" fontFamily={D} fontSize={38} fill={C.espresso}>
                 İzne Çevrilmez · Göreve Çağrılırsın!
               </text>
             </g>

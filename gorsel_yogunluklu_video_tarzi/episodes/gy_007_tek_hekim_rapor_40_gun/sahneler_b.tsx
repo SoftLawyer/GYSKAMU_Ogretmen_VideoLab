@@ -62,11 +62,11 @@ export const S07EkysIpucu: React.FC = () => {
       </g>
 
       <g transform={`translate(486,360) scale(${p1})`}>
-        <rect x={-360} y={-95} width={720} height={190} rx={26} fill={C.paper} stroke={INK} strokeWidth={6} />
+        <rect x={-385} y={-95} width={770} height={190} rx={26} fill={C.paper} stroke={INK} strokeWidth={6} />
         <text y={-20} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={23} fill={C.muted}>
           40 GÜNLÜK LİMİT KİMİ KAPSAR?
         </text>
-        <text y={40} textAnchor="middle" fontFamily={D} fontSize={48} fill={C.espresso}>
+        <text y={40} textAnchor="middle" fontFamily={D} fontSize={42} fill={C.espresso}>
           Yalnızca Tek Hekim Raporlarını!
         </text>
       </g>
