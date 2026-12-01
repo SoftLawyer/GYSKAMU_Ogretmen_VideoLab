@@ -22,11 +22,11 @@ import numpy as np
 SR = 44100
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 FPS = 30
-BEAT_GAP = 0.10     # aynı sahnedeki ifadeler arası sessizlik (sn)
-SCENE_GAP = 0.32    # sahneler arası
-SCENE_LEAD = 0.28   # sahne görseli sesten bu kadar önce başlar
-INTRO = 0.55        # ilk sahnede ses başlamadan önce
-OUTRO = 1.0
+BEAT_GAP = 0.08     # aynı sahnedeki ifadeler arası sessizlik (sn)
+SCENE_GAP = 0.24    # sahneler arası
+SCENE_LEAD = 0.22   # sahne görseli sesten bu kadar önce başlar
+INTRO = 0.10        # ilk sahnede anında sesli açılış (Reels tutma oranı için)
+OUTRO = 0.65
 def load_env():
     """GEMINI_API_KEY ortamda yoksa repo kökündeki .env (gitignore'lu) dosyasından oku. Başka anahtar/kaynak kullanılmaz."""
     if os.environ.get("GEMINI_API_KEY"):

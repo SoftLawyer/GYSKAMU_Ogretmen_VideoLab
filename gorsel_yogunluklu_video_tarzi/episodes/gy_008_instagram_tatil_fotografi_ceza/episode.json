@@ -1,0 +1,98 @@
+{
+  "id": "gy_008",
+  "title": "Öğretmen Instagram'da Tatil Fotoğrafı Paylaştı, İdare Ceza Verdi — Yargı Ne Dedi?",
+  "handle": "@gyskamu",
+  "scenes": [
+    {
+      "id": "s01_olay",
+      "art": "S01Olay",
+      "kicker": "GERÇEK HUKUK VAKASI · SOSYAL MEDYA",
+      "headline": ["Tatil fotoğrafına", "*disiplin cezası!*"],
+      "footer": "657 DMK · ÖZEL HAYAT & SOSYAL MEDYA",
+      "dark": false,
+      "beats": [
+        { "say": "Bir öğretmen, yaz tatilinde kendi Instagram’ından", "pill": "Bir öğretmen, yaz tatilinde *kendi Instagram’ından*", "sfx": ["pop"] },
+        { "say": "sahilde çekildiği tatil fotoğrafını paylaştı.", "pill": "sahilde çekildiği *tatil fotoğrafını* paylaştı.", "sfx": ["notif"] },
+        { "say": "İki hafta sonra önüne disiplin soruşturması kondu!", "pill": "İki hafta sonra önüne *disiplin soruşturması* kondu!", "sfx": ["stamp", ["thud", 0.12]] }
+      ]
+    },
+    {
+      "id": "s02_ceza",
+      "art": "S02Ceza",
+      "kicker": "657 SAYILI DMK · MADDE 125/B",
+      "headline": ["İdare neden", "*ceza* verdi?"],
+      "footer": "HİZMET DIŞINDA İTİBAR VE GÜVEN MADDESİ",
+      "dark": false,
+      "beats": [
+        { "say": "İdare, altı yüz elli yedi madde yüz yirmi beşe dayandı:", "pill": "İdare *657 DMK m. 125/B*’ye dayandı:", "sfx": ["flip"] },
+        { "say": "Hizmet dışında memurun itibarını sarstın deyip", "pill": "“Hizmet dışında *itibarı sarstın*” deyip", "sfx": ["bell"] },
+        { "say": "öğretmene kınama cezası verdi!", "pill": "öğretmene *kınama cezası* verdi!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s03_dava",
+      "art": "S03Dava",
+      "kicker": "İDARE MAHKEMESİ · İPTAL DAVASI",
+      "headline": ["Öğretmen susmadı,", "*dava* açtı!"],
+      "footer": "MAHKEME KİMİ HAKLI BULDU?",
+      "dark": false,
+      "beats": [
+        { "say": "Herkes idare haklı, ceza kesin kalır dedi.", "pill": "Herkes “*ceza kesin kalır*” dedi.", "sfx": ["pop"] },
+        { "say": "Ama öğretmen susmadı, İdare Mahkemesi’ne gitti!", "pill": "Ama öğretmen susmadı, *İdare Mahkemesi’ne* gitti!", "sfx": ["riser"] },
+        { "say": "Peki yargı bu fotoğrafa ne karar verdi?", "pill": "Peki yargı bu fotoğrafa *ne karar verdi?*", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s04_karar",
+      "art": "S04Karar",
+      "kicker": "ANAYASA m.20 · ÖZEL HAYAT",
+      "headline": ["Mahkeme kararı", "*şok etti!*"],
+      "footer": "DANIŞTAY & AYM ÖZEL HAYAT İLKESİ",
+      "dark": false,
+      "beats": [
+        { "say": "İşte herkesi şaşırtan karar:", "pill": "İşte *herkesi şaşırtan* karar:", "sfx": ["riser"] },
+        { "say": "Mahkeme, kınama cezasını tek celsede iptal etti!", "pill": "Mahkeme, kınama cezasını *iptal etti!*", "sfx": ["thud", ["powerup", 0.14]] },
+        { "say": "Öğretmenin de mesai dışında özel hayatı vardır!", "pill": "Öğretmenin de mesai dışında *özel hayatı* vardır!", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s05_gerekce",
+      "art": "S05Gerekce",
+      "kicker": "YARGININ NET KRİTERİ",
+      "headline": ["Somut zarar yoksa", "*ceza yok!*"],
+      "footer": "DANIŞTAY & ANAYASA MAHKEMESİ ÖLÇÜLÜLÜK",
+      "dark": false,
+      "beats": [
+        { "say": "Danıştay ve Anayasa Mahkemesi çok net:", "pill": "*Danıştay ve AYM* çok net:", "sfx": ["flip"] },
+        { "say": "Sıradan tatil paylaşımı kamu hizmetini aksatmaz.", "pill": "Sıradan tatil paylaşımı *kamu hizmetini* aksatmaz.", "sfx": ["pop"] },
+        { "say": "Somut zarar kanıtlanmadan ceza verilemez!", "pill": "*Somut zarar* kanıtlanmadan ceza verilemez!", "sfx": ["lock"] }
+      ]
+    },
+    {
+      "id": "s06_sinir",
+      "art": "S06Sinir",
+      "kicker": "KIRMIZI ÇİZGİ · NE ZAMAN CEZA OLUR?",
+      "headline": ["Peki sınır", "*nerede* biter?"],
+      "footer": "ÖZEL HAYAT vs. SUÇ & HAKARET SINIRI",
+      "dark": false,
+      "beats": [
+        { "say": "Ama unutma, sınır şu:", "pill": "Ama unutma, *sınır* şu:", "sfx": ["stamp"] },
+        { "say": "Hakaret, suç unsuru ya da kurum sırrı varsa", "pill": "*Hakaret, suç unsuru* ya da *kurum sırrı* varsa", "sfx": ["slash"] },
+        { "say": "disiplin cezası anında geçerli olur!", "pill": "disiplin cezası *anında geçerli* olur!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s07_kapanis",
+      "art": "S07Kapanis",
+      "kicker": "AÇIKLAMAYI MUTLAKA OKU · @gyskamu",
+      "headline": ["Haklarını bil,", "*susma!*"],
+      "footer": "TÜM KANUN MADDELERİ AÇIKLAMADA 👇",
+      "dark": false,
+      "beats": [
+        { "say": "Özel hayatının sınırını bil, haksız cezaya boyun eğme!", "pill": "Özel hayatının *sınırını bil*, haksız cezaya boyun eğme!", "sfx": ["ding"] },
+        { "say": "Bilmen gereken tüm kanun maddeleri açıklamada, mutlaka oku!", "pill": "Tüm kanun maddeleri *açıklamada*, mutlaka oku!", "sfx": ["notif"] },
+        { "say": "Öğretmen arkadaşına gönder, bizi takip et!", "pill": "Öğretmen arkadaşına *gönder*, takip et!", "sfx": ["cash"] }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "last_no": 7,
+  "last_no": 8,
   "episodes": [
     {
       "no": 1,
@@ -125,6 +125,24 @@
       "video_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_007_tek_hekim_rapor_40_gun/gy_007_tek_hekim_rapor_40_gun.mp4",
       "caption_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_007_tek_hekim_rapor_40_gun/caption.txt",
       "created_at": "2026-11-29"
+    },
+    {
+      "no": 8,
+      "id": "gy_008",
+      "title": "Öğretmen Instagram'da Tatil Fotoğrafı Paylaştı, İdare Ceza Verdi — Yargı Ne Dedi?",
+      "laws": [
+        "657 sayılı DMK m. 8 & m. 125/B-d (Hizmet Dışında İtibar ve Güven — Kınama Cezası)",
+        "T.C. Anayasası m. 20 (Özel Hayatın Gizliliği) & m. 26 (İfade Özgürlüğü)",
+        "Danıştay & Anayasa Mahkemesi (AYM) İçtihatları (Somut Kamu Zararı & Ölçülülük İlkesi)"
+      ],
+      "duration_sec": 49.61,
+      "scenes": 7,
+      "beats": 21,
+      "voice": "gemini:gemini-2.5-flash-preview-tts:Charon",
+      "voice_locked": true,
+      "video_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_008_instagram_tatil_fotografi_ceza/gy_008_instagram_tatil_fotografi_ceza.mp4",
+      "caption_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_008_instagram_tatil_fotografi_ceza/caption.txt",
+      "created_at": "2026-12-01"
     }
   ]
 }
