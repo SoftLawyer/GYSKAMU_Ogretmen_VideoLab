@@ -1,5 +1,5 @@
 {
-  "last_no": 8,
+  "last_no": 9,
   "episodes": [
     {
       "no": 1,
@@ -143,6 +143,25 @@
       "video_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_008_instagram_tatil_fotografi_ceza/gy_008_instagram_tatil_fotografi_ceza.mp4",
       "caption_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_008_instagram_tatil_fotografi_ceza/caption.txt",
       "created_at": "2026-12-01"
+    },
+    {
+      "no": 9,
+      "id": "gy_009",
+      "title": "Sendika Kararıyla 1 Gün İş Bırakan Öğretmene Disiplin Cezası Verilebilir mi? (AYM & Danıştay)",
+      "laws": [
+        "Anayasa Mahkemesi Bireysel Başvuru Kararı: 2014/4199 (Sendika Hakkı Kapsamında İş Bırakma)",
+        "Anayasa Mahkemesi Bireysel Başvuru Kararı: 2014/7668 (Siyasi/Amaç Dışı Eylem Sınırı)",
+        "Danıştay İDDK Kararı: 22.05.2013, E:2009/1063, K:2013/1998",
+        "T.C. Anayasası m. 51 & m. 90, AİHS m. 11, 657 DMK m. 125, 4688 sayılı Kanun m. 18"
+      ],
+      "duration_sec": 50.87,
+      "scenes": 7,
+      "beats": 21,
+      "voice": "gemini:gemini-2.5-flash-preview-tts:Charon",
+      "voice_locked": true,
+      "video_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_009_sendikal_eylem_disiplin_cezasi/gy_009_sendikal_eylem_disiplin_cezasi.mp4",
+      "caption_path": "gorsel_yogunluklu_video_tarzi/episodes/gy_009_sendikal_eylem_disiplin_cezasi/caption.txt",
+      "created_at": "2026-12-02"
     }
   ]
 }

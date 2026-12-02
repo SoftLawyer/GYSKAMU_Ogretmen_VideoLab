@@ -1,0 +1,98 @@
+{
+  "id": "gy_009",
+  "title": "Sendika Kararıyla 1 Gün İş Bırakan Öğretmene Disiplin Cezası Verilebilir mi? (AYM & Danıştay)",
+  "handle": "@gyskamu",
+  "scenes": [
+    {
+      "id": "s01_olay",
+      "art": "S01Olay",
+      "kicker": "SENDİKAL EYLEM · GERÇEK DAVA",
+      "headline": ["1 günlük eyleme", "*disiplin cezası!*"],
+      "footer": "657 DMK · 4688 SAYILI KANUN · ANAYASA m.51",
+      "dark": false,
+      "beats": [
+        { "say": "Öğretmen, sendika kararıyla bir günlük", "pill": "Öğretmen, sendika kararıyla *1 günlük*", "sfx": ["pop"] },
+        { "say": "iş bırakma eylemine katıldı.", "pill": "*iş bırakma* eylemine katıldı.", "sfx": ["bell"] },
+        { "say": "İdare ise önüne disiplin cezası koydu!", "pill": "İdare ise önüne *disiplin cezası* koydu!", "sfx": ["stamp", ["thud", 0.12]] }
+      ]
+    },
+    {
+      "id": "s02_ceza",
+      "art": "S02Ceza",
+      "kicker": "657 SAYILI DMK · MADDE 125",
+      "headline": ["İdare neye", "*dayandı?*"],
+      "footer": "ÖZÜRSÜZ GÖREVE GELMEME İDDİASI",
+      "dark": false,
+      "beats": [
+        { "say": "Müdür, altı yüz elli yedi madde yüz yirmi beşe dayandı:", "pill": "Müdür *657 DMK m. 125*’e dayandı:", "sfx": ["flip"] },
+        { "say": "Memurun grev hakkı yok, özürsüz gelmedin deyip", "pill": "“*Grev hakkı yok*, özürsüz gelmedin” deyip", "sfx": ["slash"] },
+        { "say": "öğretmene aylıktan kesme cezası verdi!", "pill": "öğretmene *aylıktan kesme* cezası verdi!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s03_basvuru",
+      "art": "S03Basvuru",
+      "kicker": "ANAYASA MAHKEMESİ · 2014/4199",
+      "headline": ["Dosya yüksek", "*yargıya* gitti!"],
+      "footer": "AYM 2014/4199 · DANIŞTAY İDDK E:2009/1063",
+      "dark": false,
+      "beats": [
+        { "say": "Herkes memur eyleme katılamaz, ceza kesin kalır dedi.", "pill": "Herkes “*ceza kesin kalır*” dedi.", "sfx": ["pop"] },
+        { "say": "Ama dosya Anayasa Mahkemesi ve Danıştay’a taşındı.", "pill": "Ama dosya *AYM ve Danıştay*’a taşındı.", "sfx": ["riser"] },
+        { "say": "Peki yüksek yargı ne karar verdi?", "pill": "Peki yüksek yargı *ne karar verdi?*", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s04_karar",
+      "art": "S04Karar",
+      "kicker": "ANAYASA m.51 & m.90 · AİHS m.11",
+      "headline": ["Ceza tamamen", "*iptal edildi!*"],
+      "footer": "SENDİKAL FAALİYET GEÇERLİ MAZERETTİR",
+      "dark": false,
+      "beats": [
+        { "say": "İşte herkesi şaşırtan emsal karar:", "pill": "İşte *herkesi şaşırtan* emsal karar:", "sfx": ["riser"] },
+        { "say": "Yüksek yargı, verilen disiplin cezasını bozdu!", "pill": "Yüksek yargı *disiplin cezasını* bozdu!", "sfx": ["thud", ["powerup", 0.14]] },
+        { "say": "Sendika kararıyla eylem mazeret sayılır, ceza verilemez!", "pill": "Sendikal eylem *mazeret sayılır*, ceza verilemez!", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s05_kriter",
+      "art": "S05Kriter",
+      "kicker": "AYM & DANIŞTAY KORUMA ŞARTI",
+      "headline": ["Anayasa m. 51", "*neyi* korur?"],
+      "footer": "ÖZLÜK, EKONOMİK VE MESLEKİ HAKLAR",
+      "dark": false,
+      "beats": [
+        { "say": "Anayasa Mahkemesi de çok net:", "pill": "*Anayasa Mahkemesi* de çok net:", "sfx": ["flip"] },
+        { "say": "Özlük ve ekonomik hak için bir günlük eylem", "pill": "*Özlük ve ekonomik hak* için 1 günlük eylem", "sfx": ["pop"] },
+        { "say": "Anayasa madde elli bir kapsamında korunur!", "pill": "*Anayasa m. 51* kapsamında korunur!", "sfx": ["lock"] }
+      ]
+    },
+    {
+      "id": "s06_sinir",
+      "art": "S06Sinir",
+      "kicker": "KIRMIZI ÇİZGİ · AYM 2014/7668",
+      "headline": ["Peki sınır", "*nerede* biter?"],
+      "footer": "MESLEKİ HAK vs. SİYASİ & UZUN SÜRELİ EYLEM",
+      "dark": false,
+      "beats": [
+        { "say": "Ama kritik kırmızı çizgi şu:", "pill": "Ama *kritik kırmızı çizgi* şu:", "sfx": ["stamp"] },
+        { "say": "Mesleki hak dışındaki salt siyasi eylemlerde", "pill": "Mesleki hak dışındaki *salt siyasi* eylemlerde", "sfx": ["slash"] },
+        { "say": "ya da uzun süreli hizmet aksamasında koruma kalkar!", "pill": "ya da uzun süreli aksamada *koruma kalkar!*", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s07_kapanis",
+      "art": "S07Kapanis",
+      "kicker": "TEK SAYFALIK REHBER DM’DE · @gyskamu",
+      "headline": ["Takip et,", "*SENDİKA* yaz!"],
+      "footer": "İTİRAZ SÜRELERİ · EK DERS · KARAR ÖZETİ",
+      "dark": false,
+      "beats": [
+        { "say": "İtiraz süresi, ek ders durumu ve tam karar özetini ister misin?", "pill": "*İtiraz süresi, ek ders* ve tam karar özetini ister misin?", "sfx": ["notif"] },
+        { "say": "Bizi takip et ve DM’den sendika yaz!", "pill": "Bizi *takip et* ve DM’den *SENDİKA* yaz!", "sfx": ["ding"] },
+        { "say": "Tek sayfalık hukuk rehberini hemen gönderelim!", "pill": "*Tek sayfalık rehberi* hemen gönderelim!", "sfx": ["cash"] }
+      ]
+    }
+  ]
+}
