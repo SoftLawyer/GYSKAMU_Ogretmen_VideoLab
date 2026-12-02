@@ -84,14 +84,14 @@
     {
       "id": "s07_kapanis",
       "art": "S07Kapanis",
-      "kicker": "TEK SAYFALIK REHBER DM’DE · @gyskamu",
+      "kicker": "HUKUK REHBERİ DM’DE · @gyskamu",
       "headline": ["Takip et,", "*SENDİKA* yaz!"],
       "footer": "İTİRAZ SÜRELERİ · EK DERS · KARAR ÖZETİ",
       "dark": false,
       "beats": [
         { "say": "İtiraz süresi, ek ders durumu ve tam karar özetini ister misin?", "pill": "*İtiraz süresi, ek ders* ve tam karar özetini ister misin?", "sfx": ["notif"] },
         { "say": "Bizi takip et ve DM’den sendika yaz!", "pill": "Bizi *takip et* ve DM’den *SENDİKA* yaz!", "sfx": ["ding"] },
-        { "say": "Tek sayfalık hukuk rehberini hemen gönderelim!", "pill": "*Tek sayfalık rehberi* hemen gönderelim!", "sfx": ["cash"] }
+        { "say": "Hukuk rehberini hemen gönderelim!", "pill": "*Hukuk rehberini* hemen gönderelim!", "sfx": ["cash"] }
       ]
     }
   ]

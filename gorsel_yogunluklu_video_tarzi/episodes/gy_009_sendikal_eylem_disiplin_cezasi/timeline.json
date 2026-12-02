@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "total": 50.87,
+ "total": 47.78,
  "audio": "gv/gy_009/master.mp3",
  "voice": {
   "id": "gemini:gemini-2.5-flash-preview-tts:Charon",
@@ -10,175 +10,175 @@
   {
    "id": "s01_olay",
    "start": 0.0,
-   "end": 6.09,
+   "end": 5.95,
    "beats": [
     {
      "start": 0.0,
      "voiceStart": 0.1,
-     "voiceEnd": 2.43,
-     "end": 2.46
+     "voiceEnd": 3.62,
+     "end": 3.65
     },
     {
-     "start": 2.46,
-     "voiceStart": 2.51,
-     "voiceEnd": 3.76,
-     "end": 3.79
+     "start": 3.65,
+     "voiceStart": 3.7,
+     "voiceEnd": 4.4,
+     "end": 4.43
     },
     {
-     "start": 3.79,
-     "voiceStart": 3.84,
-     "voiceEnd": 6.07,
-     "end": 6.09
+     "start": 4.43,
+     "voiceStart": 4.48,
+     "voiceEnd": 5.93,
+     "end": 5.95
     }
    ]
   },
   {
    "id": "s02_ceza",
-   "start": 6.09,
-   "end": 13.43,
+   "start": 5.95,
+   "end": 13.57,
    "beats": [
     {
-     "start": 6.09,
-     "voiceStart": 6.31,
-     "voiceEnd": 8.76,
-     "end": 8.79
+     "start": 5.95,
+     "voiceStart": 6.17,
+     "voiceEnd": 8.84,
+     "end": 8.87
     },
     {
-     "start": 8.79,
-     "voiceStart": 8.84,
-     "voiceEnd": 11.41,
-     "end": 11.44
+     "start": 8.87,
+     "voiceStart": 8.92,
+     "voiceEnd": 10.2,
+     "end": 10.23
     },
     {
-     "start": 11.44,
-     "voiceStart": 11.49,
-     "voiceEnd": 13.41,
-     "end": 13.43
+     "start": 10.23,
+     "voiceStart": 10.28,
+     "voiceEnd": 13.55,
+     "end": 13.57
     }
    ]
   },
   {
    "id": "s03_basvuru",
-   "start": 13.43,
-   "end": 21.23,
+   "start": 13.57,
+   "end": 20.94,
    "beats": [
     {
-     "start": 13.43,
-     "voiceStart": 13.65,
-     "voiceEnd": 16.75,
-     "end": 16.78
+     "start": 13.57,
+     "voiceStart": 13.79,
+     "voiceEnd": 16.61,
+     "end": 16.64
     },
     {
-     "start": 16.78,
-     "voiceStart": 16.83,
-     "voiceEnd": 19.39,
-     "end": 19.42
+     "start": 16.64,
+     "voiceStart": 16.69,
+     "voiceEnd": 19.23,
+     "end": 19.26
     },
     {
-     "start": 19.42,
-     "voiceStart": 19.47,
-     "voiceEnd": 21.21,
-     "end": 21.23
+     "start": 19.26,
+     "voiceStart": 19.31,
+     "voiceEnd": 20.92,
+     "end": 20.94
     }
    ]
   },
   {
    "id": "s04_karar",
-   "start": 21.23,
-   "end": 28.29,
+   "start": 20.94,
+   "end": 28.49,
    "beats": [
     {
-     "start": 21.23,
-     "voiceStart": 21.45,
-     "voiceEnd": 23.42,
-     "end": 23.45
+     "start": 20.94,
+     "voiceStart": 21.16,
+     "voiceEnd": 23.03,
+     "end": 23.06
     },
     {
-     "start": 23.45,
-     "voiceStart": 23.5,
-     "voiceEnd": 25.97,
-     "end": 26.0
+     "start": 23.06,
+     "voiceStart": 23.11,
+     "voiceEnd": 25.45,
+     "end": 25.48
     },
     {
-     "start": 26.0,
-     "voiceStart": 26.05,
-     "voiceEnd": 28.27,
-     "end": 28.29
+     "start": 25.48,
+     "voiceStart": 25.53,
+     "voiceEnd": 28.47,
+     "end": 28.49
     }
    ]
   },
   {
    "id": "s05_kriter",
-   "start": 28.29,
-   "end": 35.23,
+   "start": 28.49,
+   "end": 34.08,
    "beats": [
     {
-     "start": 28.29,
-     "voiceStart": 28.51,
-     "voiceEnd": 29.41,
-     "end": 29.44
+     "start": 28.49,
+     "voiceStart": 28.71,
+     "voiceEnd": 30.01,
+     "end": 30.04
     },
     {
-     "start": 29.44,
-     "voiceStart": 29.49,
-     "voiceEnd": 30.86,
-     "end": 30.89
+     "start": 30.04,
+     "voiceStart": 30.09,
+     "voiceEnd": 32.14,
+     "end": 32.17
     },
     {
-     "start": 30.89,
-     "voiceStart": 30.94,
-     "voiceEnd": 35.21,
-     "end": 35.23
+     "start": 32.17,
+     "voiceStart": 32.22,
+     "voiceEnd": 34.06,
+     "end": 34.08
     }
    ]
   },
   {
    "id": "s06_sinir",
-   "start": 35.23,
-   "end": 42.38,
+   "start": 34.08,
+   "end": 40.46,
    "beats": [
     {
-     "start": 35.23,
-     "voiceStart": 35.45,
-     "voiceEnd": 37.1,
-     "end": 37.13
+     "start": 34.08,
+     "voiceStart": 34.3,
+     "voiceEnd": 35.66,
+     "end": 35.69
     },
     {
-     "start": 37.13,
-     "voiceStart": 37.18,
-     "voiceEnd": 39.74,
-     "end": 39.77
+     "start": 35.69,
+     "voiceStart": 35.74,
+     "voiceEnd": 38.02,
+     "end": 38.05
     },
     {
-     "start": 39.77,
-     "voiceStart": 39.82,
-     "voiceEnd": 42.36,
-     "end": 42.38
+     "start": 38.05,
+     "voiceStart": 38.1,
+     "voiceEnd": 40.44,
+     "end": 40.46
     }
    ]
   },
   {
    "id": "s07_kapanis",
-   "start": 42.38,
-   "end": 50.87,
+   "start": 40.46,
+   "end": 47.78,
    "beats": [
     {
-     "start": 42.38,
-     "voiceStart": 42.6,
-     "voiceEnd": 45.79,
-     "end": 45.82
+     "start": 40.46,
+     "voiceStart": 40.68,
+     "voiceEnd": 43.6,
+     "end": 43.63
     },
     {
-     "start": 45.82,
-     "voiceStart": 45.87,
-     "voiceEnd": 48.02,
-     "end": 48.05
+     "start": 43.63,
+     "voiceStart": 43.68,
+     "voiceEnd": 45.69,
+     "end": 45.72
     },
     {
-     "start": 48.05,
-     "voiceStart": 48.1,
-     "voiceEnd": 50.22,
-     "end": 50.87
+     "start": 45.72,
+     "voiceStart": 45.77,
+     "voiceEnd": 47.13,
+     "end": 47.78
     }
    ]
   }

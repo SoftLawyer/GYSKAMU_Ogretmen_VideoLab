@@ -125,13 +125,13 @@ export const S07Kapanis: React.FC = () => {
         </g>
       )}
 
-      {/* Beat 2: Tek Sayfalık Rehber + @gyskamu */}
+      {/* Beat 2: Hukuk Rehberi + @gyskamu */}
       {p2 > 0.05 && (
         <g transform={`translate(486,605) scale(${lerp(1.25, 1, p2)})`}>
           <rect x={-385} y={-72} width={770} height={144} rx={26} fill={C.espresso} stroke={C.goldBright} strokeWidth={6} />
           <Sparkle x={-325} y={0} s={0.95} />
-          <text y={-12} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={24} fill={C.cream}>
-            📄 TEK SAYFALIK HUKUK REHBERİ HEMEN GELSİN
+          <text y={-12} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={26} fill={C.cream}>
+            📄 HUKUK REHBERİ HEMEN GELSİN
           </text>
           <text y={38} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={32} letterSpacing={2.5} fill={C.goldBright}>
             + TAKİP ET · @gyskamu
