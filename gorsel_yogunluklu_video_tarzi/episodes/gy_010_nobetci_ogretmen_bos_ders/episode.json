@@ -1,0 +1,98 @@
+{
+  "id": "gy_010",
+  "title": "Nöbetçi Öğretmen Boş Derse Girerse Ek Ders Alabilir mi? (Danıştay 12. Daire & İDDK)",
+  "handle": "@gyskamu_ekys",
+  "scenes": [
+    {
+      "id": "s01_olay",
+      "art": "S01Olay",
+      "kicker": "NÖBET GÖREVİ · GERÇEK DAVA",
+      "headline": ["Nöbetçiyken boş derse", "*girene ek ders var mı?*"],
+      "footer": "TRABZON ORTAHİSAR · DANIŞTAY 12. DAİRE",
+      "dark": false,
+      "beats": [
+        { "say": "Okulda nöbetçisiniz, bir öğretmen raporlu.", "pill": "Okulda *nöbetçisiniz*, bir öğretmen raporlu.", "sfx": ["pop"] },
+        { "say": "İdare sizi boş derse gönderdi, sınıfın başında durup kendi dersinizi anlattınız.", "pill": "İdare gönderdi, *sınıfın başında durup* kendi dersinizi anlattınız.", "sfx": ["bell"] },
+        { "say": "Peki bu dersin ek ders ücretini alabilir misiniz?", "pill": "Peki *ek ders ücretini* alabilir misiniz?", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s02_basvuru",
+      "art": "S02Basvuru",
+      "kicker": "MÜZİK DERSİ · SOSYAL BİLGİLER",
+      "headline": ["Kendi dersini işledi,", "*ücreti reddedildi!*"],
+      "footer": "2006/11350 SAYILI EK DERS KARARI",
+      "dark": false,
+      "beats": [
+        { "say": "Trabzon’da nöbetçi sosyal bilgiler öğretmeni,", "pill": "Trabzon’da *nöbetçi sosyal bilgiler* öğretmeni,", "sfx": ["flip"] },
+        { "say": "raporlu müzik öğretmeninin boş dersinde kendi dersini işledi.", "pill": "boş müzik dersinde *kendi dersini* işledi.", "sfx": ["pop"] },
+        { "say": "Ama ek ders talebi ilçe tarafından reddedildi!", "pill": "Ama *ek ders talebi* ilçe tarafından *reddedildi!*", "sfx": ["stamp", ["thud", 0.12]] }
+      ]
+    },
+    {
+      "id": "s03_dava",
+      "art": "S03Dava",
+      "kicker": "DANIŞTAY’DA İPTAL DAVASI",
+      "headline": ["Sendika kararı", "*yargıya* taşıdı!"],
+      "footer": "EKSİK DÜZENLEME İDDİASI",
+      "dark": false,
+      "beats": [
+        { "say": "Sendika konuyu doğrudan Danıştay’a taşıdı.", "pill": "Sendika konuyu *Danıştay’a* taşıdı.", "sfx": ["whoosh"] },
+        { "say": "Ek Ders Kararı’nda boş derse giren nöbetçiye ödeme yok,", "pill": "“Mevzuatta *boş derse ödeme* hükmü yok,", "sfx": ["flip"] },
+        { "say": "bu eksik düzenleme iptal edilsin dedi!", "pill": "bu *eksik düzenleme* iptal edilsin!”", "sfx": ["riser"] }
+      ]
+    },
+    {
+      "id": "s04_karar",
+      "art": "S04Karar",
+      "kicker": "DANIŞTAY 12. DAİRE · E:2020/2122",
+      "headline": ["Danıştay davayı", "*oybirliğiyle reddetti!*"],
+      "footer": "İDDK E:2023/2905, K:2025/18 İLE ONANDI",
+      "dark": false,
+      "beats": [
+        { "say": "Herkes öğretmen haklı çıkar, ek ders ödenir sanıyordu.", "pill": "Herkes “*ek ders ödenir*” sanıyordu.", "sfx": ["pop"] },
+        { "say": "Ama Danıştay Onikinci Daire davayı oybirliğiyle reddetti!", "pill": "Ama Danıştay 12. Daire *davayı reddetti!*", "sfx": ["thud", ["stamp", 0.14]] },
+        { "say": "Üst kurul İDDK da bu ret kararını onadı.", "pill": "Üst kurul *İDDK* da kararı *onadı.*", "sfx": ["lock"] }
+      ]
+    },
+    {
+      "id": "s05_gerekce",
+      "art": "S05Gerekce",
+      "kicker": "KARARIN KRİTİK AYRIMI",
+      "headline": ["Mevzuatta", "*açık hüküm* yok!"],
+      "footer": "NÖBET GÖREVİ vs. FİİLÎ DERS GÖREVİ",
+      "dark": false,
+      "beats": [
+        { "say": "Çünkü Ek Ders Kararı’nda nöbetçinin boş derse girmesi için", "pill": "Ek Ders Kararı’nda *nöbetçinin boş dersi* için", "sfx": ["flip"] },
+        { "say": "açık bir ücret maddesi bulunmuyor.", "pill": "*açık bir ödeme maddesi* bulunmuyor.", "sfx": ["slash"] },
+        { "say": "Sınıfın güvenliğini sağlamak ya da kendi dersini işlemek ek ders doğurmuyor!", "pill": "*Güvenlik için durmak* ya da *kendi dersini işlemek* ek ders doğurmuyor!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s06_istisna",
+      "art": "S06Istisna",
+      "kicker": "MEB GÖRÜŞÜ & KDK ÇİZGİSİ",
+      "headline": ["Peki hangi durumda", "*ek ders* ödenir?"],
+      "footer": "YAZILI GÖREVLENDİRME + MÜFREDAT ŞARTI",
+      "dark": false,
+      "beats": [
+        { "say": "Peki hiç mi ek ders alınamaz?", "pill": "Peki *hiç mi* ek ders alınamaz?", "sfx": ["pop"] },
+        { "say": "KDK ve MEB görüşüne göre tek şart şu:", "pill": "KDK & MEB’e göre *tek şart* şu:", "sfx": ["riser"] },
+        { "say": "Ücret onayıyla o dersin müfredatını fiilen işlemeniz gerekir.", "pill": "*Ücret onayıyla* müfredatı *fiilen işlemek!*", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s07_kapanis",
+      "art": "S07Kapanis",
+      "kicker": "SENİN OKULUNDA DURUM NE? · @gyskamu_ekys",
+      "headline": ["Yorumda buluşalım,", "*zümrene gönder!*"],
+      "footer": "DANIŞTAY 12. DAİRE · E:2020/2122 · K:2023/628",
+      "dark": false,
+      "beats": [
+        { "say": "Sizin okulda nöbetçiyken boş derse girince ek ders yazılıyor mu?", "pill": "Sizin okulda *boş derse ek ders* yazılıyor mu?", "sfx": ["notif"] },
+        { "say": "Yorumlarda okulunuzdaki uygulamayı mutlaka yazın,", "pill": "Yorumlarda *okulunuzdaki uygulamayı* yazın,", "sfx": ["pop"] },
+        { "say": "bizi takip edip videoyu öğretmen arkadaşınıza gönderin!", "pill": "*Takip et* ve videoyu *zümrene gönder!*", "sfx": ["cash"] }
+      ]
+    }
+  ]
+}
