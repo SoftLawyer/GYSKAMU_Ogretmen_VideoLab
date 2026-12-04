@@ -11,7 +11,7 @@
       "footer": "657 DMK m.125/D · ÖĞRETMEN & MEMUR EMSALİ",
       "dark": false,
       "beats": [
-        { "say": "Meslektaşlarla kurulan WhatsApp grubunda sert eleştiri yazdınız.", "pill": "Meslektaşlarla kurulan *WhatsApp grubunda* sert eleştiri yazdınız.", "sfx": ["pop"] },
+        { "say": "Öğretmenler arasında kurulan WhatsApp grubunda sert eleştiri yazdınız.", "pill": "*Öğretmenler arasında* kurulan WhatsApp grubunda sert eleştiri yazdınız.", "sfx": ["pop"] },
         { "say": "Gruptan biri mesajların ekran görüntüsünü yönetime verdi.", "pill": "Gruptan biri mesajların *ekran görüntüsünü* yönetime verdi.", "sfx": ["notif"] },
         { "say": "İdare de size disiplin cezası kesti!", "pill": "İdare de size *disiplin cezası* kesti!", "sfx": ["stamp", ["thud", 0.12]] }
       ]

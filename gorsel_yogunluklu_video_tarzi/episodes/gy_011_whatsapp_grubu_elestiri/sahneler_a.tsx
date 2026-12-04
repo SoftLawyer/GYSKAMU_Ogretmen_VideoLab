@@ -20,8 +20,8 @@ export const S01Olay: React.FC = () => {
           <g transform={`translate(320,320) scale(${p0})`}>
             <rect x={-215} y={-225} width={430} height={450} rx={32} fill={C.paper} stroke={INK} strokeWidth={7} />
             <rect x={-215} y={-225} width={430} height={72} rx={24} fill={C.teal} stroke={INK} strokeWidth={5} />
-            <text y={-180} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={22} letterSpacing={2} fill={C.goldBright}>
-              MESLEKTAŞ WHATSAPP GRUBU
+            <text y={-180} textAnchor="middle" fontFamily={M} fontWeight={700} fontSize={21} letterSpacing={2} fill={C.goldBright}>
+              ÖĞRETMENLER WHATSAPP GRUBU
             </text>
             {/* Mesaj balonları */}
             <rect x={-180} y={-120} width={330} height={72} rx={18} fill={C.cream} stroke={INK} strokeWidth={4} />
