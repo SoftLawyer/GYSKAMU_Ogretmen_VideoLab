@@ -1,0 +1,98 @@
+{
+  "id": "gy_011",
+  "title": "WhatsApp Grubunda İsim Vermeden Sert Eleştiri Disiplin Cezası Sebebi mi? (Danıştay 12. Daire)",
+  "handle": "@gyskamu_ekys",
+  "scenes": [
+    {
+      "id": "s01_olay",
+      "art": "S01Olay",
+      "kicker": "WHATSAPP GRUBU · GERÇEK EMSAL",
+      "headline": ["Grupta sert eleştiri,", "*1 yıl kademe cezası!*"],
+      "footer": "657 DMK m.125/D · ÖĞRETMEN & MEMUR EMSALİ",
+      "dark": false,
+      "beats": [
+        { "say": "Meslektaşlarla kurulan WhatsApp grubunda sert eleştiri yazdınız.", "pill": "Meslektaşlarla kurulan *WhatsApp grubunda* sert eleştiri yazdınız.", "sfx": ["pop"] },
+        { "say": "Gruptan biri mesajların ekran görüntüsünü yönetime verdi.", "pill": "Gruptan biri mesajların *ekran görüntüsünü* yönetime verdi.", "sfx": ["notif"] },
+        { "say": "İdare de size disiplin cezası kesti!", "pill": "İdare de size *disiplin cezası* kesti!", "sfx": ["stamp", ["thud", 0.12]] }
+      ]
+    },
+    {
+      "id": "s02_ceza",
+      "art": "S02Ceza",
+      "kicker": "657 DMK · MADDE 125/D",
+      "headline": ["1 yıl kademe", "*durdurma cezası!*"],
+      "footer": "YEREL MAHKEME CEZAYI HUKUKA UYGUN BULDU",
+      "dark": false,
+      "beats": [
+        { "say": "Gerçek davada kamu görevlisine ağır bir ceza verildi:", "pill": "Gerçek davada *kamu görevlisine* ağır bir ceza verildi:", "sfx": ["flip"] },
+        { "say": "Altı yüz elli yedi üzerinden bir yıl kademe durdurma!", "pill": "*657* üzerinden *1 yıl kademe durdurma!*", "sfx": ["slash"] },
+        { "say": "Üstelik yerel mahkeme de bu cezayı haklı buldu!", "pill": "Üstelik *yerel mahkeme* de bu cezayı haklı buldu!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s03_temyiz",
+      "art": "S03Temyiz",
+      "kicker": "DANIŞTAY 12. DAİRE · E:2016/2694",
+      "headline": ["Dosya temyizde", "*Danıştay’a* taşındı!"],
+      "footer": "ÖZEL GRUP YAZIŞMASI · MUHATAP KİM?",
+      "dark": false,
+      "beats": [
+        { "say": "Herkes WhatsApp mesajı yüzünden ceza kesinleşti sandı.", "pill": "Herkes *WhatsApp mesajı* yüzünden ceza kesinleşti sandı.", "sfx": ["pop"] },
+        { "say": "Ama dosya Danıştay Onikinci Daire’ye taşındı.", "pill": "Ama dosya *Danıştay 12. Daire’ye* taşındı.", "sfx": ["riser"] },
+        { "say": "Peki yüksek yargı bu mesajlar için ne dedi?", "pill": "Peki yüksek yargı bu mesajlar için *ne dedi?*", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s04_karar",
+      "art": "S04Karar",
+      "kicker": "DANIŞTAY 12. DAİRE · K:2019/2648",
+      "headline": ["Danıştay kararı", "*temyizde bozdu!*"],
+      "footer": "10.04.2019 TARİHLİ EMSAL KARAR",
+      "dark": false,
+      "beats": [
+        { "say": "İşte tüm memur ve öğretmenleri rahatlatan karar:", "pill": "İşte tüm memur ve öğretmenleri *rahatlatan karar:*", "sfx": ["riser"] },
+        { "say": "Danıştay yerel mahkemenin ret kararını bozdu!", "pill": "Danıştay yerel mahkemenin *ret kararını bozdu!*", "sfx": ["thud", ["powerup", 0.14]] },
+        { "say": "Verilen kademe durdurma cezasında hukuki isabet yok dedi!", "pill": "Verilen cezada *hukuki isabet yok* dedi!", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s05_gerekce",
+      "art": "S05Gerekce",
+      "kicker": "BOZMA GEREKÇESİ · 2 KRİTİK ŞART",
+      "headline": ["Muhatap belli", "*değilse ceza yok!*"],
+      "footer": "KAPALI GRUP + İSİM VERİLMEMESİ",
+      "dark": false,
+      "beats": [
+        { "say": "Çünkü mesajlar kapalı bir WhatsApp grubunda yazılmıştı.", "pill": "Çünkü mesajlar *kapalı bir WhatsApp grubunda* yazılmıştı.", "sfx": ["flip"] },
+        { "say": "Yazışmalarda amirlerin ismi açıkça hedef alınmamıştı.", "pill": "Yazışmalarda *amirlerin ismi* açıkça hedef alınmamıştı.", "sfx": ["pop"] },
+        { "say": "Muhatap belli değilse disiplin cezası verilemez!", "pill": "*Muhatap belli değilse* disiplin cezası *verilemez!*", "sfx": ["lock"] }
+      ]
+    },
+    {
+      "id": "s06_sinir",
+      "art": "S06Sinir",
+      "kicker": "DİKKAT · KIRMIZI ÇİZGİ",
+      "headline": ["Peki koruma", "*ne zaman* kalkar?"],
+      "footer": "DOĞRUDAN İSİM VEREREK HAKARET",
+      "dark": false,
+      "beats": [
+        { "say": "Ama şu kırmızı çizgiyi sakın unutmayın:", "pill": "Ama şu *kırmızı çizgiyi* sakın unutmayın:", "sfx": ["stamp"] },
+        { "say": "Grupta doğrudan isim verip hakaret ederseniz,", "pill": "Grupta *doğrudan isim verip* hakaret ederseniz,", "sfx": ["slash"] },
+        { "say": "bu koruma kalkar ve disiplin cezası alabilirsiniz!", "pill": "bu koruma kalkar ve *disiplin cezası* alabilirsiniz!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s07_kapanis",
+      "art": "S07Kapanis",
+      "kicker": "BU BİLGİYİ KAYDET · @gyskamu_ekys",
+      "headline": ["Kaydet ve", "*zümrene gönder!*"],
+      "footer": "DANIŞTAY 12. DAİRE · E:2016/2694 · K:2019/2648",
+      "dark": false,
+      "beats": [
+        { "say": "Sizin okul WhatsApp grubunda böyle bir gerilim yaşandı mı?", "pill": "Sizin okul *WhatsApp grubunda* böyle bir gerilim yaşandı mı?", "sfx": ["notif"] },
+        { "say": "Yorumlarda paylaşın, bu videoyu mutlaka kaydedin,", "pill": "Yorumlarda paylaşın, bu videoyu *mutlaka kaydedin,*", "sfx": ["pop"] },
+        { "say": "bizi takip edip zümre arkadaşınıza gönderin!", "pill": "bizi *takip edip* zümre arkadaşınıza gönderin!", "sfx": ["cash"] }
+      ]
+    }
+  ]
+}
