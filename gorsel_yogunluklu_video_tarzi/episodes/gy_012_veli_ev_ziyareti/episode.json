@@ -1,0 +1,98 @@
+{
+  "id": "gy_012",
+  "title": "Öğretmenlere Veli Ev Ziyareti Zorunlu mu? (MEB Resmî Görüş Yazısı & Anayasa m. 18)",
+  "handle": "@gyskamu_ekys",
+  "scenes": [
+    {
+      "id": "s01_olay",
+      "art": "S01Olay",
+      "kicker": "OKUL WHATSAPP GRUBU · BASKI",
+      "headline": ["En az 3 ev ziyareti", "*zorunlu* mu?"],
+      "footer": "FOTOĞRAF + RAPOR İSTEYEN PROJELER",
+      "dark": false,
+      "beats": [
+        { "say": "Okul grubuna yazı geldi: Her öğretmen en az üç veli evi gezecek!", "pill": "Okul grubuna yazı geldi: Her öğretmen *en az 3 veli evi* gezecek!", "sfx": ["pop"] },
+        { "say": "Üstüne fotoğraf çekip form doldurmanız da istendi.", "pill": "Üstüne *fotoğraf çekip* form doldurmanız da istendi.", "sfx": ["notif"] },
+        { "say": "Peki öğretmen veli ev ziyaretine zorlanabilir mi?", "pill": "Peki öğretmen *veli ev ziyaretine* zorlanabilir mi?", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s02_baski",
+      "art": "S02Baski",
+      "kicker": "MESAİ DIŞI GÖREV İDDİASI",
+      "headline": ["Yapmazsam", "*soruşturma* açılır mı?"],
+      "footer": "İL / İLÇE PROJELERİ · KOTA BASKISI",
+      "dark": false,
+      "beats": [
+        { "say": "Birçok okulda proje adı altında öğretmenlere kota konuluyor.", "pill": "Birçok okulda *proje adı altında* öğretmenlere kota konuluyor.", "sfx": ["flip"] },
+        { "say": "Sınıfın belirli yüzdesini gezmezsen tutanak tutulur deniyor.", "pill": "Sınıfın belirli yüzdesini *gezmezsen tutanak tutulur* deniyor.", "sfx": ["slash"] },
+        { "say": "Öğretmenler de mecbur sanıp mesai dışı ev geziyor!", "pill": "Öğretmenler de *mecbur sanıp* mesai dışı ev geziyor!", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s03_genelge",
+      "art": "S03Genelge",
+      "kicker": "MEB MEVZUATI · 2017/20 GENELGESİ",
+      "headline": ["Dayanak genelge", "*yürürlükten kalktı!*"],
+      "footer": "2002/27 SAYILI GENELGE ARTIK YOK",
+      "dark": false,
+      "beats": [
+        { "say": "Oysa hukuki gerçek bambaşka!", "pill": "Oysa *hukuki gerçek* bambaşka!", "sfx": ["pop"] },
+        { "say": "Ev ziyaretine dayanak olan iki bin iki taksim yirmi yedi genelgesi,", "pill": "Ev ziyaretine dayanak olan *2002/27* genelgesi,", "sfx": ["flip"] },
+        { "say": "iki bin on yedi taksim yirmi genelgesiyle yürürlükten kaldırıldı!", "pill": "*2017/20 genelgesiyle* yürürlükten kaldırıldı!", "sfx": ["stamp", ["thud", 0.12]] }
+      ]
+    },
+    {
+      "id": "s04_gorus",
+      "art": "S04Gorus",
+      "kicker": "MEB RESMÎ GÖRÜŞ YAZISI · 23.11.2018",
+      "headline": ["Bakanlık çok net:", "*Zorunlu görev yok!*"],
+      "footer": "22542465 SAYILI RESMÎ YAZI",
+      "dark": false,
+      "beats": [
+        { "say": "Üstelik Milli Eğitim Bakanlığı da resmî yazıyla nokta koydu:", "pill": "Üstelik *MEB* de *resmî yazıyla* nokta koydu:", "sfx": ["riser"] },
+        { "say": "Yirmi üç Kasım iki bin on sekiz tarihli görüş yazısı çok açık:", "pill": "*23.11.2018* tarihli görüş yazısı çok açık:", "sfx": ["flip"] },
+        { "say": "Öğretmenlere zorunlu olarak ev ziyareti görevi verilemez!", "pill": "Öğretmenlere *zorunlu olarak ev ziyareti* görevi *verilemez!*", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s05_anayasa",
+      "art": "S05Anayasa",
+      "kicker": "ANAYASA MADDE 18 · ANGARYA YASAĞI",
+      "headline": ["Zorla çalıştırma ve", "*angarya* yasaktır!"],
+      "footer": "657 DMK · MEB YÖNETMELİĞİ m.43",
+      "dark": false,
+      "beats": [
+        { "say": "Öğretmenin görev tanımında veli evi gezmek yer almaz.", "pill": "Öğretmenin görev tanımında *veli evi gezmek* yer almaz.", "sfx": ["flip"] },
+        { "say": "Anayasa madde on sekiz uyarınca angarya kesinlikle yasaktır!", "pill": "*Anayasa m. 18* uyarınca *angarya* kesinlikle yasaktır!", "sfx": ["lock"] },
+        { "say": "Mesai dışı ev ziyaretine kimse sizi zorlayamaz!", "pill": "Mesai dışı ev ziyaretine *kimse sizi zorlayamaz!*", "sfx": ["thud"] }
+      ]
+    },
+    {
+      "id": "s06_gonulluluk",
+      "art": "S06Gonulluluk",
+      "kicker": "PEKİ NE ZAMAN YAPILIR?",
+      "headline": ["Tamamen", "*gönüllülük* esası!"],
+      "footer": "ÖĞRETMENİN KENDİ RIZASIYLA",
+      "dark": false,
+      "beats": [
+        { "say": "Elbette öğrenci yararı için isterseniz gidebilirsiniz.", "pill": "Elbette öğrenci yararı için *isterseniz* gidebilirsiniz.", "sfx": ["pop"] },
+        { "say": "Ama bu tamamen öğretmenin kendi rızasına bağlıdır.", "pill": "Ama bu tamamen *öğretmenin kendi rızasına* bağlıdır.", "sfx": ["ding"] },
+        { "say": "Baskı varsa sendikanızla birlikte yazılı tebligat isteyin!", "pill": "Baskı varsa *sendikanızla* birlikte *yazılı tebligat* isteyin!", "sfx": ["stamp"] }
+      ]
+    },
+    {
+      "id": "s07_kapanis",
+      "art": "S07Kapanis",
+      "kicker": "SENİN OKULUNDA DURUM NE? · @gyskamu_ekys",
+      "headline": ["Kaydet ve", "*zümrene gönder!*"],
+      "footer": "MEB 23.11.2018 · ANAYASA m.18",
+      "dark": false,
+      "beats": [
+        { "say": "Sizin okulda da ev ziyareti zorunlu tutuluyor mu?", "pill": "Sizin okulda da *ev ziyareti* zorunlu tutuluyor mu?", "sfx": ["notif"] },
+        { "say": "Yorumlarda paylaşın, bu videoyu mutlaka kaydedin,", "pill": "Yorumlarda paylaşın, bu videoyu *mutlaka kaydedin,*", "sfx": ["pop"] },
+        { "say": "bizi takip edip zümre arkadaşınıza gönderin!", "pill": "bizi *takip edip* zümre arkadaşınıza gönderin!", "sfx": ["cash"] }
+      ]
+    }
+  ]
+}

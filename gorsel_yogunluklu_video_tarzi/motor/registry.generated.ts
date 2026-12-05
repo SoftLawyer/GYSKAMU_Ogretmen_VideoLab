@@ -34,6 +34,9 @@ import { art as art9 } from "../episodes/gy_010_nobetci_ogretmen_bos_ders/art";
 import ep10 from "../episodes/gy_011_whatsapp_grubu_elestiri/episode.json";
 import tl10 from "../episodes/gy_011_whatsapp_grubu_elestiri/timeline.json";
 import { art as art10 } from "../episodes/gy_011_whatsapp_grubu_elestiri/art";
+import ep11 from "../episodes/gy_012_veli_ev_ziyareti/episode.json";
+import tl11 from "../episodes/gy_012_veli_ev_ziyareti/timeline.json";
+import { art as art11 } from "../episodes/gy_012_veli_ev_ziyareti/art";
 export const EPISODES: { id: string; ep: Episode; tl: Timeline; art: Record<string, React.FC> }[] = [
   { id: "gy-001", ep: ep0 as Episode, tl: tl0 as unknown as Timeline, art: art0 as Record<string, React.FC> },
   { id: "gy-002", ep: ep1 as Episode, tl: tl1 as unknown as Timeline, art: art1 as Record<string, React.FC> },
@@ -46,4 +49,5 @@ export const EPISODES: { id: string; ep: Episode; tl: Timeline; art: Record<stri
   { id: "gy-009", ep: ep8 as Episode, tl: tl8 as unknown as Timeline, art: art8 as Record<string, React.FC> },
   { id: "gy-010", ep: ep9 as Episode, tl: tl9 as unknown as Timeline, art: art9 as Record<string, React.FC> },
   { id: "gy-011", ep: ep10 as Episode, tl: tl10 as unknown as Timeline, art: art10 as Record<string, React.FC> },
+  { id: "gy-012", ep: ep11 as Episode, tl: tl11 as unknown as Timeline, art: art11 as Record<string, React.FC> },
 ];
