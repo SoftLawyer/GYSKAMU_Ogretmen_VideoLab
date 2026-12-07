@@ -1,0 +1,98 @@
+{
+  "id": "gy_014",
+  "title": "Hafta Sonu Veli Toplantısı Zorunlu mu? Ek Ders Ödenir mi? (İstanbul 14. İdare Mahkemesi)",
+  "handle": "@gyskamu_ekys",
+  "scenes": [
+    {
+      "id": "s01_olay",
+      "art": "S01Olay",
+      "kicker": "CUMARTESİ VELİ TOPLANTISI · İKİ SORU",
+      "headline": ["Hafta sonu toplantı", "*zorunlu* mu?"],
+      "footer": "MEB YÖNETMELİKLERİ · ANAYASA m.18",
+      "dark": false,
+      "beats": [
+        { "say": "Müdür cumartesi gününe veli toplantısı koydu:", "pill": "Müdür *cumartesi* gününe *veli toplantısı* koydu:", "sfx": ["pop"] },
+        { "say": "Gitmezseniz disiplin cezası alır mısınız?", "pill": "Gitmezseniz *disiplin cezası* alır mısınız?", "sfx": ["notif"] },
+        { "say": "Giderseniz ek ders ücreti alabilir misiniz?", "pill": "Giderseniz *ek ders ücreti* alabilir misiniz?", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s02_zorunluluk",
+      "art": "S02Zorunluluk",
+      "kicker": "MEB YÖNETMELİKLERİ · ÇALIŞMA GÜNLERİ",
+      "headline": ["Resmî toplantı", "*hafta içi* yapılır!"],
+      "footer": "MESAİ DIŞI ZORUNLULUK YOK",
+      "dark": false,
+      "beats": [
+        { "say": "Önce birinci soru: Hafta sonu toplantı zorunlu mu?", "pill": "Önce birinci soru: *Hafta sonu toplantı* zorunlu mu?", "sfx": ["flip"] },
+        { "say": "MEB yönetmeliklerine göre resmî toplantılar çalışma günlerinde yapılır.", "pill": "MEB yönetmeliklerine göre *resmî toplantılar* çalışma günlerinde yapılır.", "sfx": ["pop"] },
+        { "say": "Mesai dışı cumartesi toplantısı tamamen gönüllülük esasına dayanır!", "pill": "Mesai dışı cumartesi toplantısı tamamen *gönüllülük* esasına dayanır!", "sfx": ["lock"] }
+      ]
+    },
+    {
+      "id": "s03_ceza",
+      "art": "S03Ceza",
+      "kicker": "ANAYASA MADDE 18 · ANGARYA YASAĞI",
+      "headline": ["Gitmeyene", "*ceza* verilemez!"],
+      "footer": "RESEN ÇAĞRI VE SORUŞTURMA YOK",
+      "dark": false,
+      "beats": [
+        { "say": "Anayasa madde on sekiz uyarınca angarya yasaktır.", "pill": "*Anayasa m. 18* uyarınca *angarya* yasaktır.", "sfx": ["flip"] },
+        { "say": "Okul idaresi öğretmenleri hafta sonu toplantıya resen zorlayamaz.", "pill": "Okul idaresi öğretmenleri hafta sonu toplantıya *resen zorlayamaz.*", "sfx": ["slash"] },
+        { "say": "Katılmayan öğretmene bu nedenle disiplin cezası verilemez!", "pill": "Katılmayan öğretmene *disiplin cezası verilemez!*", "sfx": ["stamp"] }
+      ]
+    },
+    {
+      "id": "s04_dava",
+      "art": "S04Dava",
+      "kicker": "KADIKÖY · GERÇEK MAHKEME DAVASI",
+      "headline": ["Peki katılan", "*ek ders* alır mı?"],
+      "footer": "İSTANBUL 14. İDARE MAHKEMESİ",
+      "dark": false,
+      "beats": [
+        { "say": "Şimdi ikinci soru: Giderseniz ek ders alabilir misiniz?", "pill": "Şimdi ikinci soru: Giderseniz *ek ders* alabilir misiniz?", "sfx": ["pop"] },
+        { "say": "İstanbul’da bir öğretmen cumartesi veli toplantısına katıldı.", "pill": "İstanbul’da bir öğretmen *cumartesi veli toplantısına* katıldı.", "sfx": ["whoosh"] },
+        { "say": "Ek ders talebi reddedilince konu İdare Mahkemesi’ne taşındı!", "pill": "*Ek ders talebi* reddedilince konu *İdare Mahkemesi’ne* taşındı!", "sfx": ["riser"] }
+      ]
+    },
+    {
+      "id": "s05_karar",
+      "art": "S05Karar",
+      "kicker": "İSTANBUL 14. İDARE MAHKEMESİ KARARI",
+      "headline": ["Ek ders", "*faiziyle* ödensin!"],
+      "footer": "EMEK KARŞILIKSIZ BIRAKILAMAZ",
+      "dark": false,
+      "beats": [
+        { "say": "İşte öğretmenleri sevindiren emsal karar:", "pill": "İşte öğretmenleri sevindiren *emsal karar:*", "sfx": ["riser"] },
+        { "say": "İstanbul On Dördüncü İdare Mahkemesi idarenin reddini iptal etti!", "pill": "*İstanbul 14. İdare Mahkemesi* idarenin reddini *iptal etti!*", "sfx": ["thud", ["powerup", 0.14]] },
+        { "say": "Veli toplantısını ders saati sayıp faiziyle ödenmesine hükmetti!", "pill": "Toplantıyı *ders saati* sayıp *faiziyle ödenmesine* hükmetti!", "sfx": ["cash"] }
+      ]
+    },
+    {
+      "id": "s06_yol",
+      "art": "S06Yol",
+      "kicker": "PEKİ UYGULAMADA NE YAPMALI?",
+      "headline": ["Haklıysan", "*dilekçe* ver!"],
+      "footer": "YAZILI BAŞVURU + İDARE MAHKEMESİ",
+      "dark": false,
+      "beats": [
+        { "say": "Özetle hafta sonu toplantıya katılmak zorunda değilsiniz.", "pill": "Özetle hafta sonu toplantıya *katılmak zorunda değilsiniz.*", "sfx": ["pop"] },
+        { "say": "Ama öğrenci yararı için hafta sonu toplantı yaptıysanız,", "pill": "Ama öğrenci yararı için *hafta sonu toplantı* yaptıysanız,", "sfx": ["flip"] },
+        { "say": "ek ders için yazılı dilekçe verip yargı yolunu kullanabilirsiniz!", "pill": "*ek ders için* yazılı dilekçe verip *yargı yolunu* kullanabilirsiniz!", "sfx": ["ding"] }
+      ]
+    },
+    {
+      "id": "s07_kapanis",
+      "art": "S07Kapanis",
+      "kicker": "SENİN OKULUNDA DURUM NE? · @gyskamu_ekys",
+      "headline": ["Kaydet ve", "*zümrene gönder!*"],
+      "footer": "İSTANBUL 14. İDARE MAHKEMESİ · ANAYASA m.18",
+      "dark": false,
+      "beats": [
+        { "say": "Sizin okulda veli toplantıları hafta sonu mu yapılıyor?", "pill": "Sizin okulda *veli toplantıları* hafta sonu mu yapılıyor?", "sfx": ["notif"] },
+        { "say": "Yorumlarda paylaşın, bu videoyu mutlaka kaydedin,", "pill": "Yorumlarda paylaşın, bu videoyu *mutlaka kaydedin,*", "sfx": ["pop"] },
+        { "say": "bizi takip edip zümre arkadaşınıza gönderin!", "pill": "bizi *takip edip* zümre arkadaşınıza gönderin!", "sfx": ["cash"] }
+      ]
+    }
+  ]
+}
